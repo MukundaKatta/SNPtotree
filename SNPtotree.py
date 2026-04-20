@@ -138,7 +138,7 @@ for pair in ds_comb:
     elif len(mn_D) >= 1 and len(mn_A) >= 1 and len(mn_X) >= 1: #there is D and A and X in alternative column
         Result2_list=["downstream"]
     else:
-        Result_list=["ERROR"] #Error means there is no derived allele of this marker
+        Result2_list=["ERROR"] #Error means there is no derived allele of this marker
     
     #Combine both comparisons
     same_value = set(Result_list) & set(Result2_list)
